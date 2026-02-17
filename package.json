@@ -1,0 +1,19 @@
+{
+  "name": "pelagus-json-reader",
+  "version": "1.0.0",
+  "description": "Decrypt and read encrypted Ethereum keystore JSON files",
+  "license": "MIT",
+  "type": "module",
+  "main": "read-keystore.js",
+  "bin": {
+    "pelagus-json-reader": "read-keystore.js",
+    "read-keystore": "read-keystore.js"
+  },
+  "scripts": {
+    "read": "node read-keystore.js",
+    "decrypt": "node read-keystore.js"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  }
+}
